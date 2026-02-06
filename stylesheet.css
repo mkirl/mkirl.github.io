@@ -1,0 +1,21 @@
+h1 {
+    text-align: center;
+}
+
+.outer-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    height: 30vh;
+    width: 30vw;
+}
+
+.inner-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background: aquamarine;
+    padding: 2rem;
+}
