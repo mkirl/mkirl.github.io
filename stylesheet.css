@@ -13,17 +13,28 @@ h1 {
 
 .inner-container {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
-    flex-wrap: wrap;
+    text-align: center;
     background: aquamarine;
     padding: 1.5rem;
-    border-radius: 6px;
-    min-height: 150px;
+    border-radius: 8px;
+    margin: 0;
+    gap: 0.5rem;
+    min-height: 120px;
 }
 
 .inner-container img {
     max-width: 100%;
     margin-top: 0.5rem;
     border-radius: 4px;
+}
+
+a {
+    color: #1a1a2e;
+}
+
+a:hover {
+    color: #e94560;
 }
